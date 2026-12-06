@@ -1,0 +1,5 @@
+== DNS Threat Report: dns_log.csv (850 queries, 4 clients)
+
+[HIGH] BEACON  10.0.0.47  status.cdn-update.test   110 queries, every 60.1s (jitter CV 0.030)
+[HIGH] DGA     10.0.0.58  63 unique domains        e.g. vqdr917qsnf6.test, x7v03nlz6hwdqryzd.test, d9w275pkacd8.example
+[HIGH] TUNNEL  10.0.0.34  exfil-zone.test          60 queries, avg first-label length 52 chars, ~4680 bytes encoded

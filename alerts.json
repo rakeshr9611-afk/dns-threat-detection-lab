@@ -1,0 +1,32 @@
+{
+  "stats": {
+    "queries": 850,
+    "clients": 4
+  },
+  "alerts": [
+    {
+      "type": "BEACON",
+      "severity": "HIGH",
+      "technique": "T1071.004",
+      "client": "10.0.0.47",
+      "domain": "status.cdn-update.test",
+      "detail": "110 queries, every 60.1s (jitter CV 0.030)"
+    },
+    {
+      "type": "DGA",
+      "severity": "HIGH",
+      "technique": "T1568.002",
+      "client": "10.0.0.58",
+      "domain": "63 unique domains",
+      "detail": "e.g. vqdr917qsnf6.test, x7v03nlz6hwdqryzd.test, d9w275pkacd8.example"
+    },
+    {
+      "type": "TUNNEL",
+      "severity": "HIGH",
+      "technique": "T1048",
+      "client": "10.0.0.34",
+      "domain": "exfil-zone.test",
+      "detail": "60 queries, avg first-label length 52 chars, ~4680 bytes encoded"
+    }
+  ]
+}
